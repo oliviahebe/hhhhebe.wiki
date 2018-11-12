@@ -1,4 +1,4 @@
-/* Colors: */
+`/* Colors: */
 font-family: PingFangSC-Semibold;
 font-size: 70px;
 color: #27323F;
@@ -177,4 +177,4 @@ font-family: PingFangSC-Regular;
 font-size: 28px;
 color: #FFFFFF;
 letter-spacing: 1.27px;
-text-align: center;
+text-align: center;`
