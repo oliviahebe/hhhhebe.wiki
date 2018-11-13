@@ -1,4 +1,4 @@
-* # UI GUIDELINE
+* # HUKE APP UI GUIDELINE
   * [Color](https://github.com/oliviahebe/hhhhebe/wiki/UI-GUIDELINE#color)
     * [Primary](https://github.com/oliviahebe/hhhhebe/wiki/UI-GUIDELINE#primaryui-color)
     * [Secondary](https://github.com/oliviahebe/hhhhebe/wiki/UI-GUIDELINE#secondaryui-color)
