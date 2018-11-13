@@ -5,5 +5,5 @@
 ![11111](https://github.com/oliviahebe/hhhhebe/blob/master/HUKE%20GUIDELINE/primary.png?raw=true)
 
 
-# Color
-![22222](https://github.com/oliviahebe/hhhhebe/blob/master/HUKE%20GUIDELINE/color.png?raw=true)
+### Secondary—UI Color
+![22222](https://github.com/oliviahebe/hhhhebe/blob/master/HUKE%20GUIDELINE/Secondary—UI color.png?raw=true)
