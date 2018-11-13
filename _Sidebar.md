@@ -16,7 +16,7 @@
     * [Style](https://github.com/oliviahebe/hhhhebe/wiki/UI-GUIDELINE#style-2)
   * [Dropdown](https://github.com/oliviahebe/hhhhebe/wiki/UI-GUIDELINE#dropdown)
     * [Condition](https://github.com/oliviahebe/hhhhebe/wiki/UI-GUIDELINE#condition-3)
-    * [Style](https://github.com/oliviahebe/hhhhebe/wiki/UI-GUIDELINE#style-3))
+    * [Style](https://github.com/oliviahebe/hhhhebe/wiki/UI-GUIDELINE#style-3)
 
 
 
